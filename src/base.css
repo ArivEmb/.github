@@ -1,0 +1,5 @@
+*{box-sizing:border-box;margin:0}
+:root{--ink:#070A12;--panel:#121B2B;--line:#293449;--snow:#F3F5F8;--steel:#A8B2C1;--slate:#7C8799;--magenta:#F012BE;--pink:#FF3DD2;--cyan:#26C6DA}
+body{background:var(--ink);color:var(--snow);font-family:"Noto Sans","Liberation Sans",sans-serif;position:relative;overflow:hidden}
+.mono{font-family:"Noto Sans Mono","DejaVu Sans Mono",monospace;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.bar{position:absolute;left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#F012BE 0%,#6E5CFC 55%,#26C6DA 100%)}
